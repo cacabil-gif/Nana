@@ -885,7 +885,7 @@
         el.style.height = size + 'px';
         el.style.borderRadius = '50%';
         el.style.background = colors[Math.floor(Math.random() * colors.length)];
-        el.style.boxShadow = `0 0 8px ${el.style.background}`;
+        el.style.boxShadow = `0 0 8px ${color}`;
         el.style.animation = `driftUp ${Math.random() * 1.4 + 1.2}s ease-out forwards`;
         el.style.animationDelay = (Math.random() * 0.4) + 's';
         layer.appendChild(el);
