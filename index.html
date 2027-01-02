@@ -776,7 +776,7 @@
       BGM_AUDIO: "assets/Adobe Express - 3b72ca23867abb43624eecec68820dd2.mp3",
 
       surpriseHeadline: "Happy Birthday My Favorite Person! 22🎂❤️",
-      cakeWishText: "May this new year feel as gentle as morning clouds, may every quiet wish in your heart find its way you, and wishing you endless peace, happiness, and safety always. You truly deserve all of it.✨",
+      cakeWishText: "May this new year feel as gentle as morning clouds, may every quiet wish in your heart find its way to you, and wishing you endless peace, happiness, and safety always. You truly deserve all of it.✨",
 
       scrapbook: [
         { img: "assets/IMG_20261229_141516.png", caption: "Agustus 2024 : momen yang tak direncanakan entah bagaimana menjadi kenangan favoritku bersamamu >.<. " },
@@ -792,7 +792,7 @@
         { title: "kesayangan", img: "assets/IMG_20261229_165253.png", audio: "assets/lv_0_20261229101748.mp4" },
         { title: "my toodler", img: "assets/IMG_20261229_165201.png", audio: "assets/lv_0_20261229095529.mp4" },
         { title: "bang jeno", img: "assets/IMG_20261229_165052.png", audio: "assets/lv_0_20261229101140.mp4" },
-        { title: "bang haechan", img: "assets/MG_20261229_165040.png", audio: "assets/lv_0_20261229101442.mp4" },
+        { title: "bang haechan", img: "assets/IMG_20261229_165040.png", audio: "assets/lv_0_20261229101442.mp4" },
         { title: "哥哥", img: "assets/IMG_20261229_165140.png", audio: "assets/lv_0_20261229100648.mp4" }
       ],
 
@@ -824,10 +824,10 @@
           "Terima kasih sudah menjadi rumah cerita, tempat tertawa tanpa perlu berpura-pura, dan teman berbagi hal-hal sederhana yang mungkin tidak berarti bagi orang lain, tetapi selalu punya tempat tersendiri dalam ingatanku. Bersamamu, aku belajar bahwa persahabatan yang tulus benar-benar ada. Dari sekian banyak orang yang mungkin akan kita temui sepanjang perjalanan hidup, aku bersyukur salah satu cerita indahku ditulis bersamamu.",
           "Dan jika suatu hari dunia kembali terasa terlalu dingin, izinkan aku menjadi salah satu tempat yang bisa menghangatkanmu.",
           "Ketika kamu kedinginan, aku akan berusaha menghangatkanmu. Ketika kamu mengulurkan tangan, aku akan berusaha menggapainya dan menggenggamnya dengan erat. Ketika langkahmu terasa berat, aku ingin menjadi tempat singgah yang bisa kamu datangi untuk beristirahat sebelum kembali melanjutkan perjalanan.",
-          "Aku ingin menjadi wadah untuk segala hal yang ingin kamu tumpahkan. Kamu tidak harus selalu membawa cerita bahagia ketika bersamaku. Ceritakan saja apapun yang memenuhi pikiranmu, bahkan hal-hal kecil yang mungkin menurutmu tidak penting. Aku mungkin tidak selalu punya jawaban untuk semuanya, tetapi aku akan berusaha mendengarkanmu tanpa membuatmu merasa harus menyembunyiakan apapun.",
+          "Aku ingin menjadi wadah untuk segala hal yang ingin kamu tumpahkan. Kamu tidak harus selalu membawa cerita bahagia ketika bersamaku. Ceritakan saja apapun yang memenuhi pikiranmu, bahkan hal-hal kecil yang mungkin menurutmu tidak penting. Aku mungkin tidak selalu punya jawaban untuk semuanya, tetapi aku akan berusaha mendengarkanmu tanpa membuatmu merasa harus menyembunyikan apapun.",
           "Ada 12 bulan, 52 minggu, 365 hari, 8.760 jam, 525.600 menit, dan 31.536.000 detik dalam satu tahun. Dari sekian banyak waktu yang berlalu, aku bersyukur karena kamulah salah satu orang yang mengisi hari-hariku. Terima kasih sudah menemani begitu banyak waktu yang kuhabiskan di setiap sudut kamarku, menghadirkan tawa di sela-sela rutinitas, dan menjadi bagian dari hidupku yang begitu berarti.",
           "Di usia barumu ini, semoga semesta selalu memelukmu dengan lembut. Semoga hal-hal baik yang selama ini kamu impikan perlahan menemukan jalannya untuk datang kepadamu. Semoga kesehatan, ketenangan, dan kebahagiaan selalu menyertai langkahmu. Aku juga berharap kamu semakin mengenal dirimu sendiri, semakin menyayangi dirimu, dan tidak pernah merasa harus menjadi orang lain agar layak dicintai.",
-          "Aku tau hidup tidak selalu berjalan sesuai harapan. Akan ada rencana yang gagal, hari-hari yang melelahkan, dan perjalanan yang terkadang terasa lebih sulit dari perkiraan. Namun, aku harap kamu tetap punya keberanian untuk melangkah, meskipun hanya sedikit drmi sedikit. Tidak perlu selalu berlari, sebab berjalan perlahan pun tetap berarti bergerak maju.",
+          "Aku tau hidup tidak selalu berjalan sesuai harapan. Akan ada rencana yang gagal, hari-hari yang melelahkan, dan perjalanan yang terkadang terasa lebih sulit dari perkiraan. Namun, aku harap kamu tetap punya keberanian untuk melangkah, meskipun hanya sedikit demi sedikit. Tidak perlu selalu berlari, sebab berjalan perlahan pun tetap berarti bergerak maju.",
           "<strong>Sekali lagi, selamat bertambah usia, Nana^o^</strong>.",
           "Aku tidak tau akan seperti apa hari-hari yang menanti kita, tetapi aku berharap masih ada banyak halaman indah yang bisa kita tulis bersama. Semoga kelak kita punya lebih banyak cerita untuk dikenang, lebih banyak tempat untuk dikunjungi, dan lebih banyak alasan untuk tertawa ketika mengingat masa-masa ini.",
           "Dunia mungkin tidak selalu baik kepadamu, tetapi aku harap kamu tidak pernah kehabisan alasan untuk mencintai kehidupan.",
@@ -1215,9 +1215,9 @@
     const envelopeWrap = document.getElementById('envelope-wrap');
     const letterModal = document.getElementById('letter-modal');
 
-    document.getElementById('letter-heading').textContent = CONFIG.letter.heading;
-    document.getElementById('letter-body').textContent = CONFIG.letter.body;
-    document.getElementById('letter-sign').textContent = CONFIG.letter.sign;
+    document.getElementById('letter-heading').innerHTML = CONFIG.letter.heading;
+    document.getElementById('letter-body').innerHTML = CONFIG.letter.body;
+    document.getElementById('letter-sign').innerHTML = CONFIG.letter.sign;
 
     envelopeWrap.addEventListener('click', () => {
       if (!envelopeWrap.classList.contains('open')) {
@@ -1297,7 +1297,7 @@
       scrollArea.innerHTML = '';
       hl.paragraphs.forEach((paragraph) => {
         const p = document.createElement('p');
-        p.textContent = paragraph;
+        p.innerHTML = paragraph;
         scrollArea.appendChild(p);
       });
     }
